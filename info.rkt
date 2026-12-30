@@ -1,5 +1,7 @@
 #lang info
 
+(define name "feed")
+
 (define collection "feed")
 (define version "0.1")
 (define deps '("base"))
